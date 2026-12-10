@@ -1,6 +1,6 @@
-# Competitor Tracker — AI Competitive Intelligence with Decodo, Vercel eve & Clerk
+# Rival Radar — AI Competitor Tracker with Decodo, Vercel eve & Clerk
 
-[![Decodo](https://img.shields.io/badge/Decodo-Web%20Data%20API-7c3aed)](https://dashboard.decodo.com/web-data/playground)
+[![Decodo](https://img.shields.io/badge/Decodo-Web%20Data%20API-7c3aed)](https://decodo.com/web-data-api?utm_medium=influencer&utm_source=Sonny+Sangha&promoter_id=16090209&fpr=sonny-ff57c7)
 [![Vercel eve](https://img.shields.io/badge/Vercel-eve%20agent-000000?logo=vercel)](https://eve.dev/docs)
 [![Clerk](https://img.shields.io/badge/Clerk-Auth%20%2B%20MCP%20OAuth-6c47ff?logo=clerk)](https://go.clerk.com/sonny)
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)](https://nextjs.org)
@@ -11,7 +11,7 @@
 
 **Type a company. Get a briefing on everyone it competes with.** The app searches the web for your competitors, maps every public page on their sites, then hands the important ones (changelogs, pricing, news) to an AI analyst that scrapes and crawls them and writes one sourced report: what they shipped, what they charge, and what changed. Then you chat with it, or plug it into Claude Code and Cursor over MCP.
 
-[**Get started →**](#-quick-start) · [**Sign up to Decodo →**](https://dashboard.decodo.com/web-data/playground) · [**Get started with Clerk →**](https://go.clerk.com/sonny) · [**Join the free AI Community →**](https://www.papareact.com/ztoh-form)
+[**Get started →**](#-quick-start) · [**Sign up to Decodo (free plan) →**](https://decodo.com/web-data-api?utm_medium=influencer&utm_source=Sonny+Sangha&promoter_id=16090209&fpr=sonny-ff57c7) · [**Get started with Clerk →**](https://go.clerk.com/sonny) · [**Join the free AI Community →**](https://www.papareact.com/ztoh-form)
 
 ![The combined competitor report: headlines, new features from every competitor in date order, big news and a pricing comparison, filterable by company](docs/assets/report.jpg)
 
@@ -28,7 +28,7 @@
 
 ## 👇🏼 DO THIS Before You Get Started
 
-1️⃣ Sign up to Decodo (free plan, no card) 👉 **[https://dashboard.decodo.com/web-data/playground](https://dashboard.decodo.com/web-data/playground)**
+1️⃣ Sign up to Decodo — free plan, up to 10,000 requests a month, no credit card required 👉 **[decodo.com/web-data-api](https://decodo.com/web-data-api?utm_medium=influencer&utm_source=Sonny+Sangha&promoter_id=16090209&fpr=sonny-ff57c7)**
 
 2️⃣ Sign up to Clerk 👉 **[https://go.clerk.com/sonny](https://go.clerk.com/sonny)**
 
@@ -36,11 +36,11 @@
 
 | Service | What it does in this build | Sign up |
 | --- | --- | --- |
-| **Decodo** | All web data. Searches for competitors, maps their sites, scrapes pricing pages, crawls changelogs, renders JavaScript-heavy pages. One API key covers all of it. | **[Create a free Decodo account →](https://dashboard.decodo.com/web-data/playground)** |
+| **Decodo** | All web data. Searches for competitors, maps their sites, scrapes pricing pages, crawls changelogs, renders JavaScript-heavy pages. One API key covers all of it. | **[Create a free Decodo account →](https://decodo.com/web-data-api?utm_medium=influencer&utm_source=Sonny+Sangha&promoter_id=16090209&fpr=sonny-ff57c7)** |
 | **Clerk** | Sign-in for the web app, user auth for the agent chat, and the OAuth server that lets Claude Code and Cursor connect to the MCP endpoint. | **[Create a free Clerk account →](https://go.clerk.com/sonny)** |
 | **Vercel** | Hosting, the eve agent runtime, AI Gateway for the model, and Runtime Cache for the one-hour result cache. | [vercel.com](https://vercel.com) |
 
-> 💡 The free Decodo plan includes up to **10K requests**, which is plenty to run this demo many times. A full report for one competitor uses roughly 10 to 15 requests.
+> 💡 Decodo's free plan includes **up to 10,000 requests a month, no credit card required**, which is plenty to run this demo many times. A full report for one competitor uses roughly 10 to 15 requests.
 
 ---
 
@@ -55,12 +55,13 @@ cd decodo-tutorial
 npm install
 cp .env.example .env.local
 
-# 2. Decodo: paste your API key from https://dashboard.decodo.com/web-data/playground
+# 2. Decodo: sign up (free plan) with the link at the top, then paste your API key from
+#    https://dashboard.decodo.com/web-data/playground
 #    into DECODO_AUTH_TOKEN in .env.local
 
 # 3. Clerk: create an app and pull its keys into .env.local
 npx -y clerk@latest auth login
-npx -y clerk@latest apps create "Competitor Tracker"      # note the app_... id it prints
+npx -y clerk@latest apps create "Rival Radar"      # note the app_... id it prints
 npx -y clerk@latest link --app <app_id>
 npx -y clerk@latest env pull
 
@@ -86,7 +87,7 @@ Open http://localhost:3000, sign in with the email you allowlisted, type a compa
 ## 🧭 Inside This README
 
 - [Quick Start](#-quick-start)
-- [What Is Competitor Tracker?](#-what-is-competitor-tracker)
+- [What Is Rival Radar?](#-what-is-rival-radar)
 - [Features](#-features)
 - [Decodo, Explained for Beginners](#-decodo-explained-for-beginners)
 - [How It Works](#-how-it-works)
@@ -100,9 +101,9 @@ Open http://localhost:3000, sign in with the email you allowlisted, type a compa
 
 ---
 
-## 🤔 What Is Competitor Tracker?
+## 🤔 What Is Rival Radar?
 
-Competitor research is mostly reading. Changelogs, pricing pages, blogs, press releases, release notes on a docs subdomain you didn't know existed. Competitor Tracker does the reading for you.
+Competitor research is mostly reading. Changelogs, pricing pages, blogs, press releases, release notes on a docs subdomain you didn't know existed. Rival Radar does the reading for you.
 
 **As a user, you can:**
 
@@ -128,7 +129,7 @@ Competitor research is mostly reading. Changelogs, pricing pages, blogs, press r
 - 🧭 **Competitor discovery** — Two Decodo searches ("X competitors", "X alternatives") are parsed into a ranked list of names, scored by how many independent results mention them.
 - 🌐 **Official-site finder** — Decodo's parsed Google results resolve each competitor to its real domain, with a "best guess" flag when no result matches the name.
 - 🔁 **Search fallback** — Some sites (google.com, for example) refuse mapping. Then the app finds their changelog, pricing, blog and careers pages through Decodo Google searches instead, keeping only the company's own sites (e.g. `gemini.google`, `workspace.google.com`).
-- 🗺️ **Site mapping** — Decodo `map` lists every public URL on a competitor's site and its subdomains (`docs.`, `status.`, `trust.`...) without downloading a single page.
+- 🗺️ **Site mapping** — Decodo `map` lists the URLs it discovers on a competitor's site and subdomains (`docs.`, `status.`, `trust.`...) from sitemaps and links, without downloading the pages.
 - 🗂️ **Page classification** — URLs are grouped into changelog, news, pricing, docs, help, careers, security, status, customers, events and legal. Dates are read from URLs, and language copies (`/fr/`, `/ar-SA/`) are de-duplicated.
 
 ### 🧠 Insights
@@ -170,7 +171,7 @@ The old way is a pile of proxies, headless browsers, retry logic and HTML parser
 | Endpoint | What you send | What you get | How this app uses it |
 | --- | --- | --- | --- |
 | `POST /v1/search` | A query | Ranked results (title, link, description) | Find competitors, find changelogs, find outside news |
-| `POST /v1/map` | A site URL, optional path filters | Every URL on the site, without fetching them | Discover changelogs, pricing, blogs, docs subdomains |
+| `POST /v1/map` | A site URL, optional path filters | The URLs it discovers (sitemap + links), without fetching them | Discover changelogs, pricing, blogs, docs subdomains |
 | `POST /v1/scrape` | A URL (or a `target` like `google_search`) | The page as Markdown, or parsed JSON | Read pricing pages, changelog indexes, announcements |
 | `POST /v1/crawl` | A start URL, limit, path filters | Several pages as Markdown (async) | Read the newest changelog entries in full |
 
@@ -284,7 +285,7 @@ The app calls the HTTP API, but Decodo meets you wherever you work:
 | --- | --- | --- |
 | **HTTP API** | Your own app (this repo) | `POST https://data.decodo.com/v1/scrape` |
 | **CLI** (`@decodo/cli`) | Terminals and AI coding agents | `decodo scrape https://example.com` · `decodo map https://site.com --limit 100` |
-| **MCP server** | Claude, Cursor and any MCP client | `https://mcp.decodo.com/mcp` with your API key as a Bearer token |
+| **MCP server** (Decodo's, at `mcp.decodo.com`) | Claude, Cursor and any MCP client | `https://mcp.decodo.com/mcp` with your API key as a Bearer token |
 | **Agent Skills** | Teaching coding agents how to use Decodo well | `decodo-web-scraping`, `decodo-price-monitoring` |
 
 This whole project was prototyped with the Decodo MCP tools in Claude Code (search → map → scrape to verify a real changelog entry) **before a single line of app code was written**. Then the same calls moved into `lib/decodo.ts`.
@@ -450,7 +451,7 @@ npx -y clerk@latest api /allowlist_identifiers -d '{"identifier":"you@example.co
 npx -y clerk@latest config patch --json '{"auth_access_control":{"sign_up_mode":"waitlist"}}'
 ```
 
-### The MCP server
+### Rival Radar's own MCP server
 
 The agent's tools are published as an MCP server at `/eve/v1/mcp` ([`agent/channels/mcp.ts`](agent/channels/mcp.ts)):
 
@@ -487,7 +488,7 @@ What an MCP client sees when it connects:
 **Connect from Claude Code:**
 
 ```bash
-claude mcp add --transport http competitor-analyst https://<your-app>.vercel.app/eve/v1/mcp
+claude mcp add --transport http rival-radar https://<your-app>.vercel.app/eve/v1/mcp
 ```
 
 Then run `/mcp` in Claude Code to sign in. The **Connect MCP** button in the top right of the app gives you this command (plus Cursor and VS Code snippets) with your URL filled in, and a **Test connection** button.
@@ -499,7 +500,7 @@ Then run `/mcp` in Claude Code to sign in. The **Connect MCP** button in the top
 ### Prerequisites
 
 - Node.js **24+**
-- A **Decodo** account and API key 👉 [dashboard.decodo.com/web-data/playground](https://dashboard.decodo.com/web-data/playground)
+- A **Decodo** account (free plan: up to 10,000 requests a month, no credit card required) 👉 [sign up here](https://decodo.com/web-data-api?utm_medium=influencer&utm_source=Sonny+Sangha&promoter_id=16090209&fpr=sonny-ff57c7), then copy your API key from the [dashboard](https://dashboard.decodo.com/web-data/playground)
 - A **Clerk** account 👉 [go.clerk.com/sonny](https://go.clerk.com/sonny)
 - A **Vercel** account (for AI Gateway and deploying)
 
@@ -524,7 +525,7 @@ https://raw.githubusercontent.com/Decodo/agent-skills/main/skills/decodo-web-scr
 My API key is in DECODO_AUTH_TOKEN. Never print it or commit it.
 ```
 
-**Decodo MCP** gives the agent search, map, scrape and crawl as tools:
+**Decodo's MCP server** (`mcp.decodo.com`, run by Decodo) gives your coding agent search, map, scrape and crawl while you build. Not to be confused with **Rival Radar's own MCP server** (`/eve/v1/mcp` on your deployment), which this project builds:
 
 ```bash
 claude mcp add --transport http decodo https://mcp.decodo.com/mcp \
@@ -543,7 +544,7 @@ decodo scrape https://ip.decodo.com
 
 ```bash
 npx -y clerk@latest auth login
-npx -y clerk@latest apps create "Competitor Tracker"
+npx -y clerk@latest apps create "Rival Radar"
 npx -y clerk@latest link --app <app_id>
 npx -y clerk@latest env pull     # writes the Clerk keys to .env.local
 ```
@@ -701,4 +702,4 @@ Signup links in this README use the project owner's campaign URL for Clerk.
 
 Built with ❤️ for the PAPAFAM. Now go **destroy the like button** on the video and build your own. 🚀
 
-**[Decodo →](https://dashboard.decodo.com/web-data/playground)** · **[Clerk →](https://go.clerk.com/sonny)** · **[Join the AI Community →](https://www.papareact.com/ztoh-form)**
+**[Decodo →](https://decodo.com/web-data-api?utm_medium=influencer&utm_source=Sonny+Sangha&promoter_id=16090209&fpr=sonny-ff57c7)** · **[Clerk →](https://go.clerk.com/sonny)** · **[Join the AI Community →](https://www.papareact.com/ztoh-form)**

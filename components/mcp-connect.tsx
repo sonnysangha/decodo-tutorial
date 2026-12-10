@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const SERVER_NAME = "competitor-analyst";
+const SERVER_NAME = "rival-radar";
 const MCP_PATH = "/eve/v1/mcp";
 
 type Client = "claude" | "cursor" | "vscode";
