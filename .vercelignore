@@ -1,0 +1,7 @@
+# Build output and local state: Vercel builds the app and the eve agent fresh.
+.eve
+.output
+.next
+.data
+.env*
+.clerk
